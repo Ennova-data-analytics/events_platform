@@ -8,7 +8,7 @@ certifi==2025.8.3
 charset-normalizer==3.4.3
 click==8.2.1
 dnspython==2.8.0
-ecdsa==0.19.1
+ecdsa==0.19.2
 email-validator==2.3.0
 fastapi==0.116.1
 h11==0.16.0
