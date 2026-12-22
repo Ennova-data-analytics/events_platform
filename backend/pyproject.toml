@@ -79,7 +79,7 @@ url = "https://download.pytorch.org/whl/cpu"
 priority = "explicit"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.3.0"
+pytest = ">=8.3,<10.0"
 # fastapi.testclient needs it; FastAPI no longer installs it by default.
 httpx2 = "^2.16.0"
 # Linters and formatters can be added here in the future
